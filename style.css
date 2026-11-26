@@ -1,4 +1,4 @@
-/* Pages web de Brise : mêmes couleurs que l'app. */
+/* Pages web de Déboucle : mêmes couleurs que l'app. */
 :root { --paper: #F4F2EE; --surface: #FFFFFF; --ink: #0B0B0C; --graphite: #6B6862; --line: #E4E1DA; --ember: #FF5A1F; }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
