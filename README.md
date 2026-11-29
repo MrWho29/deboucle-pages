@@ -1,2 +1,3 @@
 # deboucle-pages
-Repo of all the legal pages of the app com.breizhsoft.deboucle (Déboucle)
+Site public de Déboucle (com.breizhsoft.deboucle) : page d’accueil et pages légales.
+deboucle.breizhsoft.com

@@ -2,31 +2,299 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Déboucle — Aide et informations</title>
-<meta name="description" content="Déboucle aide à sortir de la boucle de la procrastination, une petite victoire à la fois. Aide, contact et pages légales.">
-<link rel="stylesheet" href="style.css">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Déboucle — Dis adieu à la procrastination</title>
+<meta name="description" content="Déboucle t’aide à sortir de la boucle de la procrastination, une petite victoire à la fois : choisis tes tâches du jour, lance un focus de 15 minutes et regarde-toi progresser. Bientôt sur iPhone.">
+<meta name="theme-color" content="#0B0B0C">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="Déboucle">
+<meta property="og:title" content="Déboucle — Dis adieu à la procrastination">
+<meta property="og:description" content="Tu repousses encore cette tâche ? Donne-lui 15 minutes. Bientôt sur iPhone.">
+<meta property="og:url" content="https://deboucle.breizhsoft.com/">
+<meta property="og:image" content="https://deboucle.breizhsoft.com/images/icone.png">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="accueil.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="accueil.js" defer></script>
 </head>
 <body>
-<main>
-  <a class="brand" href="./">Déboucle</a>
-  <h1>Sors de la boucle, une petite victoire à la fois.</h1>
-  <p>Déboucle est une app pour iPhone qui t’aide à choisir les tâches du jour, à lancer des sessions de focus chronométrées et à suivre tes progrès.</p>
 
-  <h2>Une question, une idée, un souci ?</h2>
-  <p>Écris-nous à <a href="mailto:contact@breizhsoft.com?subject=D%C3%A9boucle">contact@breizhsoft.com</a>. Nous répondons en français, le plus vite possible.</p>
-  <div class="card">
-    <p><strong>Gérer ou arrêter ton abonnement.</strong> Sur ton iPhone : Réglages › ton nom › Abonnements › Déboucle.</p>
-    <p><strong>Demander un remboursement.</strong> C’est Apple qui encaisse les paiements : la demande se fait sur <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+<!-- Le symbole Déboucle, réutilisé plus bas. -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="symbole" viewBox="8 -2 112 130">
+    <path d="M80 45.4 A40 40 0 1 0 100 80 L100 30" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round"/>
+    <circle cx="100" cy="10" r="7.5" fill="#FF5A1F"/>
+  </symbol>
+</svg>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-in">
+    <a class="logo" href="./" aria-label="Déboucle, accueil">
+      <svg class="symbol" aria-hidden="true"><use href="#symbole"/></svg>
+      Déboucle
+    </a>
+    <nav class="nav-links" aria-label="Menu">
+      <a href="#comment">Comment ça marche</a>
+      <a href="assistance.html">Assistance</a>
+      <a class="store" data-store>
+        <svg class="symbol store-ico" aria-hidden="true"><use href="#symbole"/></svg>
+        <span class="store-txt"><small data-live="Télécharger dans">Bientôt sur</small><strong data-live="Télécharger">Bientôt disponible</strong></span>
+      </a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- 1. L'ouverture : la boucle se dessine, puis se brise. -->
+  <section class="hero" id="haut">
+    <div class="orbits" aria-hidden="true"><i class="orbit o1"></i><i class="orbit o2"></i><i class="orbit o3"></i></div>
+
+    <button class="mark" type="button" data-loop="hero" aria-label="Briser la boucle encore une fois">
+      <svg viewBox="8 -2 112 130" aria-hidden="true">
+        <g class="lg">
+          <path class="lp" d="M100 80 A40 40 0 0 0 80 45.36 A40 40 0 1 0 100 80 L100 30" style="stroke-dasharray:259.44 400;stroke-dashoffset:-41.89"/>
+          <circle class="ld" cx="100" cy="10" r="7.5" style="fill:#FF5A1F"/>
+        </g>
+        <circle class="lh" cx="100" cy="10" r="7.5"/>
+      </svg>
+    </button>
+
+    <p class="pill in-1"><span class="pulse" aria-hidden="true"></span><span data-live="Disponible sur iPhone">Bientôt sur iPhone</span></p>
+
+    <h1><span class="line"><span>Brise la boucle<span class="h1-dot" aria-hidden="true"></span></span></span></h1>
+
+    <p class="lead in-2">Tu repousses encore cette tâche&nbsp;? <strong>Donne-lui 15&nbsp;minutes.</strong> Déboucle t’aide à t’y mettre, à aller au bout, et à savourer chaque petite victoire.</p>
+
+    <div class="ctas in-3">
+      <a class="store" data-store>
+        <svg class="symbol store-ico" aria-hidden="true"><use href="#symbole"/></svg>
+        <span class="store-txt"><small data-live="Télécharger dans">Bientôt sur</small><strong>l’App Store</strong></span>
+      </a>
+      <a class="ghost" href="#comment">
+        Comment ça marche
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+      </a>
+    </div>
+    <p class="fine in-4">Gratuit à télécharger · Sans compte · Sans pub</p>
+
+    <span class="cue" aria-hidden="true"></span>
+  </section>
+
+  <div class="sheet">
+
+    <!-- 2. La boucle : le texte s'éclaire au fil du défilement. -->
+    <section class="manifesto" aria-labelledby="boucle-titre">
+      <div class="wrap">
+        <p class="eyebrow" id="boucle-titre">La boucle</p>
+        <p class="words" data-words>Tu repousses. Tu culpabilises. Tu repousses encore. Plus la tâche attend, plus elle paraît énorme. Et la boucle recommence.</p>
+        <p class="after rv">Déboucle ne te demande pas de tout changer. <strong>Juste de commencer</strong></p>
+      </div>
+    </section>
+
+    <!-- 3. Comment ça marche : le téléphone change d'écran à chaque étape. -->
+    <section class="how" id="comment">
+      <div class="wrap">
+        <header class="sec-head rv">
+          <p class="eyebrow">Comment ça marche</p>
+          <h2>De «&nbsp;plus tard&nbsp;» à <span class="nw">«&nbsp;c’est fait&nbsp;».</span></h2>
+        </header>
+
+        <div class="how-grid">
+          <ol class="steps">
+            <li class="step on" data-step="0">
+              <p class="num">01 · Choisis</p>
+              <h3>Choisis ce qui compte aujourd’hui.</h3>
+              <p>Quelques tâches, pas une liste sans fin. Découpe les plus grosses en petites étapes&nbsp;: tu sais toujours par où commencer.</p>
+              <figure class="phone phone-inline"><div class="screen"><img src="images/ecran-aujourdhui.jpg" width="640" height="1391" loading="lazy" alt="L’écran Aujourd’hui de Déboucle : focus terminés, temps de focus et tâches du jour."></div></figure>
+            </li>
+            <li class="step" data-step="1">
+              <p class="num">02 · Lance</p>
+              <h3>Donne-lui 15&nbsp;minutes.</h3>
+              <p>15, 25 ou 50&nbsp;minutes, pauses comprises. La boucle se remplit minute après minute, et le temps restant te suit jusque sur l’écran verrouillé.</p>
+              <figure class="phone phone-inline"><div class="screen"><img src="images/ecran-focus.jpg" width="640" height="1391" loading="lazy" alt="Un focus en cours dans Déboucle : la boucle se remplit, 10 minutes restantes."></div></figure>
+            </li>
+            <li class="step" data-step="2">
+              <p class="num">03 · Savoure</p>
+              <h3>Regarde la boucle se briser.</h3>
+              <p>Focus terminé&nbsp;: la boucle cède, la braise s’allume et ton XP grimpe. Une petite victoire, bien réelle, qui donne envie d’en enchaîner une autre.</p>
+              <figure class="phone phone-inline"><div class="screen"><img src="images/ecran-victoire.jpg" width="640" height="1391" loading="lazy" alt="Fin d’un focus dans Déboucle : la boucle est brisée, +75 XP."></div></figure>
+            </li>
+            <li class="step" data-step="3">
+              <p class="num">04 · Progresse</p>
+              <h3>Regarde-toi avancer.</h3>
+              <p>Temps de focus, tâches finies, jours de suite&nbsp;: tes efforts deviennent visibles. Plus tu avances, plus c’est facile de continuer.</p>
+              <figure class="phone phone-inline"><div class="screen"><img src="images/ecran-progres.jpg" width="640" height="1391" loading="lazy" alt="L’écran Progrès de Déboucle : niveau, temps de focus, tâches finies et série de jours."></div></figure>
+            </li>
+          </ol>
+
+          <div class="how-sticky" aria-hidden="true">
+            <div class="phone">
+              <div class="screen">
+                <img class="on" src="images/ecran-aujourdhui.jpg" width="640" height="1391" alt="">
+                <img src="images/ecran-focus.jpg" width="640" height="1391" loading="lazy" alt="">
+                <img src="images/ecran-victoire.jpg" width="640" height="1391" loading="lazy" alt="">
+                <img src="images/ecran-progres.jpg" width="640" height="1391" loading="lazy" alt="">
+              </div>
+            </div>
+            <div class="ticks"><i class="on"></i><i></i><i></i><i></i></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Le bandeau qui défile. -->
+    <section class="band" aria-label="Une petite victoire à la fois">
+      <div class="band-in">
+        <div class="band-track">
+          <span>Une petite victoire à la fois</span><span>15&nbsp;minutes pour démarrer</span><span>Une tâche, puis une autre</span><span>Chaque effort compte</span><span>Adieu le «&nbsp;plus tard&nbsp;»</span>
+          <span aria-hidden="true">Une petite victoire à la fois</span><span aria-hidden="true">15&nbsp;minutes pour démarrer</span><span aria-hidden="true">Une tâche, puis une autre</span><span aria-hidden="true">Chaque effort compte</span><span aria-hidden="true">Adieu le «&nbsp;plus tard&nbsp;»</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Ce qu'il y a dans l'app. -->
+    <section class="features" id="fonctions">
+      <div class="wrap">
+        <header class="sec-head rv">
+          <p class="eyebrow">Dans Déboucle</p>
+          <h2>Tout pour t’y mettre.<br><span class="dim">Rien pour te disperser.</span></h2>
+        </header>
+
+        <div class="bento">
+          <article class="card dark row span4 rv">
+            <div>
+              <h3>Un minuteur à ta mesure</h3>
+              <p>15, 25 ou 50&nbsp;minutes, pauses comprises. Choisis le rythme qui va avec la tâche, et lance-toi.</p>
+              <div class="chips" aria-hidden="true"><span>15 min</span><span class="on">25 min</span><span>50 min</span></div>
+            </div>
+            <div class="viz" aria-hidden="true">
+              <div class="ring">
+                <svg viewBox="0 0 100 100"><circle class="track" cx="50" cy="50" r="40"/><circle class="bar" cx="50" cy="50" r="40"/></svg>
+                <div class="ring-c"><b>25</b><small>MIN</small></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="card span2 rv" style="--d:.1s">
+            <div>
+              <h3>Une étape à la fois</h3>
+              <p>Découpe les gros projets en petites étapes faciles à lancer.</p>
+            </div>
+            <div class="viz" aria-hidden="true">
+              <ul class="checks">
+                <li><i></i><span>Rassembler les chiffres</span></li>
+                <li><i></i><span>Faire le plan</span></li>
+                <li><i></i><span>Préparer les slides</span></li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card span2 rv">
+            <div>
+              <h3>Chaque effort compte</h3>
+              <p>XP, niveaux, séries et quêtes du jour&nbsp;: ta motivation grandit à chaque focus.</p>
+            </div>
+            <div class="viz" aria-hidden="true">
+              <div class="xp">
+                <div class="xp-top"><b>Niveau 20 · Maître du temps</b><span class="xp-gain">+75 XP</span></div>
+                <div class="bar"><i></i></div>
+                <div class="xp-meta"><span>Série <b>23 j</b></span><span>Quêtes <b>2/3</b></span></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="card dark lock row span4 rv" style="--d:.1s">
+            <div>
+              <h3>Toujours sous tes yeux</h3>
+              <p>Pendant un focus, ta tâche et le temps restant s’affichent sur l’écran verrouillé et dans la Dynamic Island.</p>
+            </div>
+            <div class="viz" aria-hidden="true">
+              <div class="island">
+                <svg class="mini" viewBox="0 0 42 42"><circle class="t" cx="21" cy="21" r="16"/><circle class="p" cx="21" cy="21" r="16"/></svg>
+                <div class="island-txt"><small>Focus</small><span>Préparer la présentation</span></div>
+                <span class="island-time" data-countdown="1104">18:24</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card span3 rv">
+            <div>
+              <h3>Prépare demain dès ce soir</h3>
+              <p>Range chaque tâche sur son jour, et réveille-toi avec un plan.</p>
+            </div>
+            <div class="viz" aria-hidden="true">
+              <div class="days">
+                <div><small>Auj.</small><b>29</b></div>
+                <div class="on"><small>lun.</small><b>30</b></div>
+                <div><small>mar.</small><b>1</b></div>
+                <div><small>mer.</small><b>2</b></div>
+                <div><small>jeu.</small><b>3</b></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="card span3 rv" style="--d:.1s">
+            <div>
+              <h3>Rien que pour toi</h3>
+              <p>Tes tâches restent sur ton iPhone, et dans ton propre iCloud si tu l’utilises. Personne d’autre ne les lit.</p>
+            </div>
+            <div class="viz" aria-hidden="true">
+              <div class="nopes"><span>Sans compte</span><span>Sans pub</span><span>Sans pistage</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
   </div>
 
-  <h2>Pages légales</h2>
-  <ul class="links">
-    <li><a href="confidentialite.html">Politique de confidentialité</a></li>
-    <li><a href="conditions.html">Conditions d’utilisation</a></li>
-  </ul>
+  <!-- 6. Le final. -->
+  <section class="final">
+    <div class="wrap">
+      <button class="mark" type="button" data-loop="final" aria-label="Briser la boucle encore une fois">
+        <svg viewBox="8 -2 112 130" aria-hidden="true">
+          <g class="lg">
+            <path class="lp" d="M100 80 A40 40 0 0 0 80 45.36 A40 40 0 1 0 100 80 L100 30" style="stroke-dasharray:259.44 400;stroke-dashoffset:-41.89"/>
+            <circle class="ld" cx="100" cy="10" r="7.5" style="fill:#FF5A1F"/>
+          </g>
+          <circle class="lh" cx="100" cy="10" r="7.5"/>
+        </svg>
+      </button>
+      <h2 class="rv">Ta première victoire<br>t’attend.</h2>
+      <p class="lead rv" data-live="Déboucle est disponible sur iPhone. Pense à la tâche que tu repousses, et donne-lui 15 minutes dès aujourd’hui.">Déboucle arrive très bientôt sur iPhone. Garde en tête la tâche que tu repousses&nbsp;: elle n’a plus longtemps à attendre.</p>
+      <div class="ctas rv">
+        <a class="store" data-store>
+          <svg class="symbol store-ico" aria-hidden="true"><use href="#symbole"/></svg>
+          <span class="store-txt"><small data-live="Télécharger dans">Bientôt sur</small><strong>l’App Store</strong></span>
+        </a>
+      </div>
+    </div>
 
-  <footer>Déboucle · <a href="mailto:contact@breizhsoft.com?subject=D%C3%A9boucle">contact@breizhsoft.com</a></footer>
+    <footer class="foot">
+      <div class="wrap">
+        <div class="foot-in">
+          <a class="logo" href="#haut">
+            <svg class="symbol" aria-hidden="true"><use href="#symbole"/></svg>
+            Déboucle
+          </a>
+          <nav aria-label="Liens utiles">
+            <a href="assistance.html">Assistance</a>
+            <a href="confidentialite.html">Confidentialité</a>
+            <a href="conditions.html">Conditions d’utilisation</a>
+            <a href="mailto:contact@breizhsoft.com?subject=D%C3%A9boucle">contact@breizhsoft.com</a>
+          </nav>
+        </div>
+        <p class="legal">© 2026 Déboucle. Apple, iPhone, App Store et Dynamic Island sont des marques d’Apple Inc.</p>
+      </div>
+    </footer>
+  </section>
+
 </main>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
 </body>
 </html>
